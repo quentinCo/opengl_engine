@@ -56,6 +56,3 @@ The library is divided in two part, each other with their namespace:
 
 - **qc::graphic**: this part contains every class and method used for the graphic rendering.
 - **qc::physic**: this part contains every class and method used for the physical simulation. 
-
-## Author
-*[Quentin Couillard](http://www.quentincouillard.com/)*
